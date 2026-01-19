@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 
 import "./App.css";
-import TaskForm from "./components/taskForm";
+import TaskForm from "./components/TaskForm";
 import TaskColumn from "./components/TaskColumn";
 import todoIcon from "./assets/direct-hit.png";
 import doingIcon from "./assets/glowing-star.png";
@@ -27,7 +27,7 @@ const App = () => {
 
   const onDrop = (status, position) => {
     console.log(
-      `${activeCard} is going to place into ${status} and at the position ${position}`
+      `${activeCard} is going to place into ${status} and at the position ${position}`,
     );
 
     if (activeCard == null || activeCard == undefined) return;
